@@ -1,8 +1,4 @@
 ![Naflows Logo](https://github.com/Naflows/naflows-auth/blob/main/assets/NAFLOWS_LOGO.png)
-# Welcome to the naflows-auth wiki
-Thank you for your interest in contributing to NAFLOWS's cybersystem for tokenization and authentication!
-
-This wiki is designed to guide you through the codebase, explain its key components, and help you understand the system’s particularities so you can contribute efficiently and confidently.
 
 ## About `auth.naflows.com`
 `auth.naflows.com` is the authentication service for the NAFLOWS system. It handles user registration, login, and session management. This service is crucial for ensuring secure access to the NAFLOWS platform. 
