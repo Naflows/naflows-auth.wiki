@@ -1,0 +1,18 @@
+![Naflows Logo](https://github.com/Naflows/naflows-auth/blob/main/assets/NAFLOWS_LOGO.png)
+# Welcome to the naflows-auth wiki
+Thank you for your interest in contributing to NAFLOWS's cybersystem for tokenization and authentication!
+
+This wiki is designed to guide you through the codebase, explain its key components, and help you understand the system’s particularities so you can contribute efficiently and confidently.
+
+## About `auth.naflows.com`
+`auth.naflows.com` is the authentication service for the NAFLOWS system. It handles user registration, login, and session management. This service is crucial for ensuring secure access to the NAFLOWS platform. 
+`auth.naflows.com` is also called the "NAFLOWS AUTHENTICATION SERVICE SYSTEM" (**NASS**).
+
+## Security Considerations
+The `.env` file contains sensitive parameters that are not to be modified without proper authorization AND consideration. 
+
+Disabling security tunnels puts the whole system at risk, as it allows unauthenticated access to the service. This should only be done in a controlled environment for testing purposes. Only administrators should have access to the `.env` file, and it should be protected with appropriate permissions.
+
+## Production Notice
+See the following file before production deployment:
+* [`./mongo-init/init.js`](./mongo-init/init.js) - Contains dummy data that can cause security issues if not removed or modified before going live.
