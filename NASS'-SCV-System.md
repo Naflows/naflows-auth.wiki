@@ -14,9 +14,9 @@ The following variables are used in the SVC process.
 | NASS_RATES_LIMIT_ENABLED | boolean | Enable or disable the rates limitation | `"true"` |
 | NASS_BLACKLIST_ENABLED | boolean | Enable or disable the blacklist checks | `"true"` |
 | NASS_SERVICE_FILTER | boolean | Enable or disable the service verification | `"true"` |
-| BLACKLIST_RATES_TIMEOUT | int | Time in seconds before the blacklist rate is reset | `60` |
-| BLACKLIST_RATES | int | Maximum number of connections per `BLACKLIST_RATES_TIMEOUT`before an IP gets blacklisted | `30` |
-| SERVICE_TOKEN_MAXIMAL_RATES | int | Maximum number of connections from a backend before forcing a new token | `1000` |
+| BLACKLIST_RATES_TIMEOUT | number | Time in seconds before the blacklist rate is reset | `60` |
+| BLACKLIST_RATES | number | Maximum number of connections per `BLACKLIST_RATES_TIMEOUT`before an IP gets blacklisted | `30` |
+| SERVICE_TOKEN_MAXIMAL_RATES | number | Maximum number of connections from a backend before forcing a new token | `1000` |
 
 
 ## Error codes
