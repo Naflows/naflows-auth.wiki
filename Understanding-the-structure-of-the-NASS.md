@@ -14,3 +14,10 @@ The key principle behind this architecture is restricting interactions to predef
 
 <img width="1580" alt="NASS basic structure" src="https://github.com/user-attachments/assets/906e95f5-d849-4ffd-a11a-27d17cb2bb90" />
 
+
+# Going deeper into the structure
+## About the requests
+Naflows' system is built around a specific request structure: the User-Client Request format (called `UCR`). 
+
+UCRs are a simple way of controling incoming data's structure to fit the system's process. This UCR is only built in the **incoming requests**, for the corresponding API only sends particular informations about itself, the actions is has done and its details, and the result code, status, and message. 
+
