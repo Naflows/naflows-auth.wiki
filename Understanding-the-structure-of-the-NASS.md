@@ -1,0 +1,16 @@
+![Naflows Logo](https://github.com/Naflows/naflows-auth/blob/main/assets/NAFLOWS_LOGO.png)
+
+# About
+This section is designed to give you a detailed understanding of the NASS structure. Grasping how it works will help you appreciate the level of security, robustness, and reliability we aim to build into the NAFLOWS infrastructure.
+
+By going through this complete guide, you'll be better equipped to contribute effectively to the backend and help us continuously improve it.
+
+# Basic overview
+The core of the infrastructure is the NASS, which serves as the mediator of the entire request/response system. Acting as a shield, it blocks insecure or potentially harmful actions before they reach the inner layers of the system.
+
+While each backend in the Naflows ecosystem is individually secured, they do not expose access to sensitive data such as user information, tokens, or sessions. Instead, they function as bridges—interfaces designed to allow users to interact with the Naflows system in a strictly controlled manner.
+
+The key principle behind this architecture is restricting interactions to predefined, explicitly coded requests. This means that only known and authorized routes can be triggered. As a result, the surface area for attacks is significantly reduced, and focus is placed on maintaining and securing a finite set of trusted entry points.
+
+<img width="1580" alt="NASS basic structure" src="https://github.com/user-attachments/assets/906e95f5-d849-4ffd-a11a-27d17cb2bb90" />
+
