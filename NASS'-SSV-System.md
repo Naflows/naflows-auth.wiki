@@ -21,10 +21,11 @@ The following variables are used in the SSV process.
 The following error codes are the one that can be returned by the NASS during the SSV:
 | Code | Message | Reason |
 | ---------- | ------- | ------ |
+| 200 | SSV Process completed successfully. | Self explanatory. |
+| 201 | Session is renewed. | Successfully renewed session with given renewal token. Response contains session ID and token value |
 | 401 | Invalid user credentials | Given credentials (password + identifier) in the UCR are invalid |
 | 401 | Invalid user credentials | Given token in the UCR is invalid |
 | 500 | Internal server error. UCR should be valid but no credentials found. | In case of failing in the UCR check (which should not happen), prevent NASS from validating the session if something is wrong with the credentials / token |
-| 200 | Session is renewed. | Successfully renewed session with given renewal token. Response contains session ID and token value |
 | 401 | Invalid session informations. | At least one of the given informations in the UCR are not aligned with the session data |
 | 401 | Session not found. | The attached session ID in the UCR is invalid |
 | 401 | Unknown user credentials. | No user found under the given user ID in the UCR |
