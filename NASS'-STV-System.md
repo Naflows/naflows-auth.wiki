@@ -1,5 +1,5 @@
 ![Naflows Logo](https://github.com/Naflows/naflows-auth/blob/main/assets/NAFLOWS_LOGO.png)
-# NASS' Secure Tokenization Verification System
+# NASS' Secure Token Verification System
 ## About 
 This is the third and last step of the NASS Verification Process. The whole point of this process is to make sure the connection to the service is secure enough before forwarding the request to the corresponding API. Tokens are another layer of authentication that also serves as a way of making sure the user is allowed to send its request.
 
