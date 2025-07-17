@@ -25,6 +25,7 @@ The following error codes are the one that can be returned by the NASS during th
 | 200 | Token use updated successfully. | Token has successfully been updated after the STV process |
 | 200 | Token is valid. | Self-explanatory |
 | 200 | Token renewed successfully. | Self-explanatory |
+| 200 | Token rights checked successfully. | Self-explanatory | 
 | 201 | Token created successfully. | Self-explanatory |
 | 400 | Token not found. | Provided token ID / value does not exist |
 | 401 | Invalid token or credentials provided. | Self-explanatory |
@@ -32,8 +33,10 @@ The following error codes are the one that can be returned by the NASS during th
 | 401 | Token is outdated or invalid. | Self-explanatory |
 | 401 | Renewal token is invalid or not provided. | Renewal token value is incorrect for user's rights token renewal |
 | 401 | Token is expired or has reached its maximum uses. Please log in again. | Sending renewal token if the token is outdated / invalid. |
+| 403 | Insufficient rights to access this route. | Self-explanatory |
 | 404 | Session not found. | Self-explanatory | 
 | 404 | User not found. | Self-explanatory |
+| 404 | Route not found. | Self-explanatory |
 | 429 | Token is frozen. | The requested token has been frozen by the NASS. Returns a `retry_after` value |
 | 500 | Failed to update token use: [reason] | Token use after STV Process has not correctly been done |
 | 500 | Internal server error: collections not found. | Self-explanatory |
@@ -42,3 +45,5 @@ The following error codes are the one that can be returned by the NASS during th
 | 500 | An error occurred while creating the token: [message] | Self-explanatory |
 | 500 | Failed to delete the old token. | Self-explanatory |
 | 500 | Failed to disable the token. | Failed to disable the outdated token |
+| 500 | Failed to fetch routes rights. | Self-explanatory |
+| 500 | An error occurred while checking token rights: [message] | Self-explanatory |
