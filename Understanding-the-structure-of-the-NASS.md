@@ -21,3 +21,5 @@ Naflows' system is built around a specific request structure: the User-Client Re
 
 UCRs are a simple way of controling incoming data's structure to fit the system's process. This UCR is only built in the **incoming requests**, for the corresponding API only sends particular informations about itself, the actions is has done and its details, and the result code, status, and message. 
 
+## NASS Processes
+<img width="3009" alt="NASS FUNCTION" src="https://github.com/user-attachments/assets/1214c236-2e5b-4aa7-93fc-2b8290eec4e8" />
