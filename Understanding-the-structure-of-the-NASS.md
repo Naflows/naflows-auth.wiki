@@ -15,6 +15,7 @@ The key principle behind this architecture is restricting interactions to predef
 [View V.0.5](https://github.com/user-attachments/assets/906e95f5-d849-4ffd-a11a-27d17cb2bb90)
 
 <img width="1580"  alt="NASS" src="https://github.com/user-attachments/assets/1f0d8455-604e-4d09-977e-95c4e6cd0fab" />
+<img width="1580" alt="NASS" src="https://github.com/user-attachments/assets/4318efd9-d9a2-413b-baef-aaf22e05a21a" />
 
 
 
