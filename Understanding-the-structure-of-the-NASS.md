@@ -12,7 +12,10 @@ While each backend in the Naflows ecosystem is individually secured, they do not
 
 The key principle behind this architecture is restricting interactions to predefined, explicitly coded requests. This means that only known and authorized routes can be triggered. As a result, the surface area for attacks is significantly reduced, and focus is placed on maintaining and securing a finite set of trusted entry points.
 
-<img width="1580" alt="NASS basic structure" src="https://github.com/user-attachments/assets/906e95f5-d849-4ffd-a11a-27d17cb2bb90" />
+[View V.0.5](https://github.com/user-attachments/assets/906e95f5-d849-4ffd-a11a-27d17cb2bb90)
+
+<img width="1580"  alt="NASS" src="https://github.com/user-attachments/assets/1f0d8455-604e-4d09-977e-95c4e6cd0fab" />
+
 
 
 # Going deeper into the structure
