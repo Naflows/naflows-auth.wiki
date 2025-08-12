@@ -10,7 +10,7 @@
 
 # NASS Contracts
 * [Overview](https://github.com/Naflows/naflows-auth/wiki/NASS-Contracts)
--* [Code Structure](https://github.com/Naflows/naflows-auth/wiki/Code-Structure)
+* [Code Structure](https://github.com/Naflows/naflows-auth/wiki/Code-Structure)
 
 # Contribution
 Want to contribute? Contact us at [social@naflows.com](mailto:social@naflows.com?subject=[Github]%20Contribute%20to%20Naflows%20wiki)
