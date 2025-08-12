@@ -5,9 +5,8 @@
 ### Contracts
 **NASS Contracts** are a secure contractual system between the NASS core and its connected APIs—whether those are part of Naflows, paid plans, or free plans.
 
-These contracts serve as a formal, secure agreement that defines how the central components of NASS communicate with connected APIs. They are most often used to authorize sensitive actions, but can also be applied to more routine tasks, such as:
+These contracts serve as a formal, secure agreement that defines how the central components of NASS communicate with connected APIs. They are most often used to authorize sensitive actions such as:
 * **Token generation requests**
-* **General API requests** to the NASS
 * **Administrative actions** for system management
 
 ### Key Differences from Sessions or Tokens
