@@ -16,6 +16,10 @@ The `.env` file contains sensitive parameters that are not to be modified withou
 
 Disabling security tunnels puts the whole system at risk, as it allows unauthenticated access to the service. This should only be done in a controlled environment for testing purposes. Only administrators should have access to the `.env` file, and it should be protected with appropriate permissions.
 
+Please note that:
+* The .env file for the whole Docker container is hidden because of security considerations. Should includes the following variables for the database / authentication system: `MONGO_INITDB_ROOT_USERNAME`, `MONGO_INITDB_ROOT_PASSWORD`, `AUTH_API_URL`, `MONGO_URL` ; and the following variable sfor the mailing system: `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, SMTP_PASS`, `SMTP_SECURE`.
+* The .env file for the `backend` system is available directly on [Github](https://github.com/Naflows/naflows-auth/blob/dev/backend/.env), and contains multiple customization settings (see the [wiki page](https://github.com/Naflows/naflows-auth/wiki/Customization-with-environment-variables) for more informations.
+
 ## Production Notice
 See the following file before production deployment:
 * [`./mongo-init/init.js`](./mongo-init/init.js) - Contains dummy data that can cause security issues if not removed or modified before going live.
