@@ -3,7 +3,7 @@
 * [Understanding the system](https://github.com/Naflows/naflows-auth/wiki/Understanding-the-structure-of-the-NASS)
 
 # Customization
-* [.env files](https://github.com/Naflows/naflows-auth/wiki/Customization-with-environment-variables)
+* [Environment variables](https://github.com/Naflows/naflows-auth/wiki/Customization-with-environment-variables)
 
 # 4-Layers-Security
 * [Secure Client Validation](https://github.com/Naflows/naflows-auth/wiki/NASS'-SCV-System)
