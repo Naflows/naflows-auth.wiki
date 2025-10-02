@@ -1,5 +1,5 @@
 # Overview
-* [Getting started](https://github.com/Naflows/naflows-auth/wiki/Getting-started-with-naflows%E2%80%90auth)
+* [Getting Started](https://github.com/Naflows/naflows-auth/wiki/Getting-started)
 * [Understanding the system](https://github.com/Naflows/naflows-auth/wiki/Understanding-the-structure-of-the-NASS)
 
 # Customization
