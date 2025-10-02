@@ -1,5 +1,3 @@
-![Naflows Logo](https://github.com/Naflows/naflows-auth/blob/main/assets/NAFLOWS_LOGO.png)
-
 # NAFLOWS Authentication Service System
 
 ## About `auth.naflows.com`
