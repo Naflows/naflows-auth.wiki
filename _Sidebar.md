@@ -6,7 +6,7 @@
 * [Environment variables](https://github.com/Naflows/naflows-auth/wiki/Customization-with-environment-variables)
 
 # 4-Layers-Security
-* [Secure Client Validation](https://github.com/Naflows/naflows-auth/wiki/NASS'-SCV-System)
+* [Secure Connection Validation](https://github.com/Naflows/naflows-auth/wiki/NASS'-SCV-System)
 * [Secure Session Validation](https://github.com/Naflows/naflows-auth/wiki/NASS'-SSV-System)
 * [Secure Token Validation](https://github.com/Naflows/naflows-auth/wiki/NASS'-STV-System)
 * [Tokens](https://github.com/Naflows/naflows-auth/wiki/Tokens)
