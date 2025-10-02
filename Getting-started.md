@@ -1,5 +1,3 @@
-# NAFLOWS Authentication Service System
-
 ## ⚠️ Important Information
 This wiki documents the internal architecture and core systems of NASS, not the public API.
 
