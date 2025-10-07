@@ -1,6 +1,7 @@
 # Overview
 * [Getting Started](https://github.com/Naflows/naflows-auth/wiki/Getting-started)
 * [Understanding the system](https://github.com/Naflows/naflows-auth/wiki/Understanding-the-structure-of-the-NASS)
+* [Setup](https://github.com/Naflows/naflows-auth/wiki/Developing-with-the-NASS)
 
 # Customization
 * [Environment variables](https://github.com/Naflows/naflows-auth/wiki/Customization-with-environment-variables)
