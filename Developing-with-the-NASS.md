@@ -37,7 +37,7 @@ cd ..
 
 ### Step 4: Configure Environment Variables
 
-Create a `.env` file in the **root directory** of the project with the following configuration:
+> Create a `.env` file in the **root directory** of the project with the following configuration:
 
 ```env
 ## Database Configuration
@@ -55,6 +55,12 @@ SMTP_USER=your@email.com            # Your email address
 SMTP_PASS=emailpassword             # Your email password
 SMTP_SECURE=true                     # Set to true for SSL/TLS, false otherwise
 ```
+
+> Create a `.env` file in the **/api** directory with the following configuration:
+```env
+AUTH_API_URL_DEV=http://auth-api-1:3000
+``` 
+
 
 **Important:** Replace the placeholder values with your actual credentials, especially:
 - `MONGO_INITDB_ROOT_USERNAME` and `MONGO_INITDB_ROOT_PASSWORD`
